@@ -7,7 +7,7 @@
     drops the execution of this role. If you need to debug this role, set the variable\\
     'common_debug_with_check_mode' to 'true' in your playbook or inventory."
   ansible.builtin.meta: end_role
-  when: (ansible_check_mode and not common_debug_with_check_mode
+  when: ansible_check_mode and not common_debug_with_check_mode
 
 - name: "Change the hostname if it matches default hostname"
   become: true
