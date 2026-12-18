@@ -1,10 +1,12 @@
 --- 
 # defaults file for ansible-linux-common
 
+
 default_timezone: "Europe/Oslo"
 default_hostname: "localhost"        # The hostname-value provided here will be replaced by the one defined in inventory if it matches the value
 default_locale: "nb_NO.UTF-8"        # TODO: Locale has some bugs still in this role
 install_extra_packages: false        # Default is false, most systems have no need of convenience-packages.
+common_debug_with_check_mode: false  # Default is 'false', set to 'true' when debugging this role with --check
 common_perform_pkg_upgrades: false   # Default is 'false', overrride with playbook
 common_perform_pkg_autoremove: false # Default is 'false', overrride with playbook
 
